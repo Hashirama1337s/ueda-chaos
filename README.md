@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0.1
 
-**Read** [TECHNICAL.md](TECHNICAL.md) · **Re-run** `bash reproduce.sh` · **Check** [proof/design_chain.txt](proof/design_chain.txt)
+**Read** [TECHNICAL.md](TECHNICAL.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** `bash reproduce.sh` · **Check** [proof/design_chain.txt](proof/design_chain.txt)
 
 ## In plain words
 
