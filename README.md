@@ -10,27 +10,39 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-Yoshisuke Ueda, at Kyoto University, studied a spring with a cubic restoring force and a little friction, pushed back
-and forth once every 2π units of time. Written out, it is x'' + 0.05 x' + x^3 = 7.5 cos t. It became one of the
-founding examples of chaos. Ueda's own account calls this setting the "representative" Ueda chaotic attractor.
+**The big question.** Yoshisuke Ueda, at Kyoto University, studied a spring that stiffens as it stretches, with a
+little friction, pushed back and forth once every 2π units of time: x'' + 0.05 x' + x^3 = 7.5 cos t. His own account
+calls this setting the "representative" Ueda chaotic attractor (the shape long simulations settle onto), one of the
+founding examples of chaos. Does the equation provably contain chaos?
 
-For decades it was called chaotic on the strength of pictures and simulations. As far as we could find, nobody had
-proved it. The usual pen-and-paper route (Melnikov's method) does not apply, and the analytic results we found for small
-friction do not reach these values. Computer-assisted proofs existed for other forced oscillators, such as the forced
-damped pendulum.
+**The picture.** Kneading dough, one fold per push. A baker stretches the dough long and lays it back across itself, so
+crumbs that start side by side end up on completely different routes. Here the dough is the set of possible states of
+the spring (where it is and how fast it moves), and each push of the forcing is one fold. We proved that one push
+stretches each of five thin boxes of states right across the next one on a route map, overhanging both ends: from the
+home box, stay home for one push or go round a five-push loop. So every route through the map is followed by a real
+motion. **Where the picture breaks.** A baker mixes all the dough; we prove the stretching only for five thin boxes. The
+theorem says nothing about most starting points, what a typical simulation settles into, or how fast nearby states
+separate (no Lyapunov exponents).
 
-![](brand/icon-picture.svg) **The idea in one picture.** **Kneading dough.** A baker stretches the dough long, lays it back across itself and stretches
-it again. Crumbs that start side by side can be sent along completely different routes. Here the "dough" is the set of possible states of the spring (where it
-is and how fast it moves), and one push of the forcing does the stretching. We picked five small, thin boxes of states
-and proved that one push stretches each box right across the next one on a fixed route map, overhanging both ends.
+**The surprise.** Small steps won. A first design jumped from the start of the loop straight back to the saddle point the
+boxes were built around, in one go, and failed: over those four pushes the motion stretches by a factor of about 2,500. Split into one-push links, every check
+passed. The box-chaining theorem is Zgliczyński and Gidea's (2004).
 
-Once every link of the route map is proved, any route you choose through it is followed by a real motion. **Where the picture breaks.** A baker mixes all the dough, but we prove the stretching only for these five thin boxes. The theorem
-says nothing about most starting points, or about what a typical simulation settles into. It also says nothing about
-how fast nearby states separate (no Lyapunov exponents).
+**What was missing.** For decades the oscillator was called chaotic on the strength of pictures and simulations. The
+usual pen-and-paper route (Melnikov's method) does not apply, and the analytic results we found for small friction do
+not reach these values. Computer-assisted proofs existed for other forced oscillators, such as the forced damped
+pendulum. As far as our search of 2026-10-05 found, nobody had proved it for Ueda's.
 
-"Proved" here means this. Every calculation returns a range that is guaranteed to contain the true value, with every
-rounding error counted. Two programs, written separately, check the whole chain. Both say VERIFIED, and both reject
-deliberately broken versions of the boxes.
+**Where we are.** Proved: at this setting the equation has a chaotic set, with infinitely many repeating motions and
+route patterns that multiply by about 1.3247 per push (the plastic number). Every calculation returns a range
+guaranteed to contain the true value, rounding included; two separately written programs check the whole chain and
+reject deliberately broken boxes. AI-assisted; nothing here is peer reviewed; full limits below.
+
+**Why it matters.** One of chaos's founding examples now has a proof, which anyone can re-run, that chaotic motions
+exist in its equation (not that the famous picture is that set). The same checker, with the equation swapped, went on to prove our [laser result](https://github.com/Hashirama1337s/laser-chaos).
+
+**If you want to build on this.** Break a box and watch the proof fail: after `bash reproduce.sh`, run
+`./check_chain controls/neg_narrowC3.txt 64 40` from `proof/`; it ends `NOT VERIFIED`.
 
 ## At a glance
 
