@@ -1,4 +1,4 @@
-# Ueda's oscillator is chaotic: a computer-assisted proof
+# Ueda's oscillator is chaotic: a certified proof
 
 **Ueda's oscillator, a damped spring pushed back and forth and called chaotic for decades on the strength of simulations, is proved to have chaotic motions, with two independently written rigorous checkers.**
 
@@ -213,7 +213,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 ## How to cite
 
 ```
-Moki & Julio (2026). Ueda's oscillator is chaotic - a computer-assisted proof. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.23172757
+Moki & Julio (2026). Ueda's oscillator is chaotic - a certified proof. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.23172757
 ```
 
 The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.23172758. Machine-readable: [CITATION.cff](CITATION.cff).
@@ -223,8 +223,8 @@ Release note - v1.0.1: adds Open doors and figures; no change to the certified r
 
 ## Related projects
 
-- [laser-chaos](https://github.com/Hashirama1337s/laser-chaos): a computer-assisted proof of a chaotic set in a loss-modulated laser model
-- [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos): a computer-assisted proof of chaotic motions in Rikitake's two-disc dynamo
+- [laser-chaos](https://github.com/Hashirama1337s/laser-chaos): a proof of a chaotic set in a loss-modulated laser model
+- [rikitake-chaos](https://github.com/Hashirama1337s/rikitake-chaos): a proof of chaotic motions in Rikitake's two-disc dynamo
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
 
 ---

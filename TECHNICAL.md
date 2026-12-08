@@ -1,4 +1,4 @@
-# Ueda's oscillator is chaotic: a computer-assisted proof
+# Ueda's oscillator is chaotic: a certified proof
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23172757.svg)](https://doi.org/10.5281/zenodo.23172757)
 
@@ -253,5 +253,5 @@ the proof.
 
 - **Licences:** text, figures and data are CC BY 4.0 (`LICENSE`); code is MIT (`LICENSE-CODE`). CAPD is used under
   its own licence and is not redistributed.
-- **Citation:** see `CITATION.cff`. Cite as Moki & Julio (2026), *Ueda's oscillator is chaotic: a computer-assisted
+- **Citation:** see `CITATION.cff`. Cite as Moki & Julio (2026), *Ueda's oscillator is chaotic: a certified
   proof*, Zenodo, doi:10.5281/zenodo.23172757.
