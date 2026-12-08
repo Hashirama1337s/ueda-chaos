@@ -10,38 +10,44 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-**The big question.** Yoshisuke Ueda, at Kyoto University, studied a spring that stiffens as it stretches, with a
+**The question.** Yoshisuke Ueda, at Kyoto University, studied a spring that stiffens as it stretches, with a
 little friction, pushed back and forth once every 2π units of time: x'' + 0.05 x' + x^3 = 7.5 cos t. His own account
 calls this setting the "representative" Ueda chaotic attractor (the shape long simulations settle onto), one of the
 founding examples of chaos. Does the equation provably contain chaos?
 
-**The picture.** Kneading dough, one fold per push. A baker stretches the dough long and lays it back across itself, so
+**The analogy.** Kneading dough, one fold per push. A baker stretches the dough long and lays it back across itself, so
 crumbs that start side by side end up on completely different routes. Here the dough is the set of possible states of
 the spring (where it is and how fast it moves), and each push of the forcing is one fold. We proved that one push
 stretches each of five thin boxes of states right across the next one on a route map, overhanging both ends: from the
 home box, stay home for one push or go round a five-push loop. So every route through the map is followed by a real
-motion. **Where the picture breaks.** A baker mixes all the dough; we prove the stretching only for five thin boxes. The
-theorem says nothing about most starting points, what a typical simulation settles into, or how fast nearby states
-separate (no Lyapunov exponents).
+motion. Where the picture breaks: a baker mixes all the dough; we prove the stretching only for five thin boxes.
 
-**The surprise.** Small steps won. A first design jumped from the start of the loop straight back to the saddle point the
-boxes were built around, in one go, and failed: over those four pushes the motion stretches by a factor of about 2,500. Split into one-push links, every check
-passed. The box-chaining theorem is Zgliczyński and Gidea's (2004).
+**The surprise.** Small steps won. A first design jumped from the start of the loop straight back to the saddle point
+the boxes were built around, in one go, and failed: over those four pushes the motion stretches by a factor of about
+2,500. Split into one-push links, every check passed. The box-chaining theorem is Zgliczyński and Gidea's (2004).
 
-**What was missing.** For decades the oscillator was called chaotic on the strength of pictures and simulations. The
+**What nobody knew.** For decades the oscillator was called chaotic on the strength of pictures and simulations. The
 usual pen-and-paper route (Melnikov's method) does not apply, and the analytic results we found for small friction do
-not reach these values. Computer-assisted proofs existed for other forced oscillators, such as the forced damped
+not reach these values. Computer-checked proofs existed for other forced oscillators, such as the forced damped
 pendulum. As far as our search of 2026-10-05 found, nobody had proved it for Ueda's.
 
 **Where we are.** Proved: at this setting the equation has a chaotic set, with infinitely many repeating motions and
 route patterns that multiply by about 1.3247 per push (the plastic number). Every calculation returns a range
 guaranteed to contain the true value, rounding included; two separately written programs check the whole chain and
-reject deliberately broken boxes. AI-assisted; nothing here is peer reviewed; full limits below.
+reject deliberately broken boxes. What did not work: the first one-jump design, and the same boxes at forcing 7.0 and
+7.4, which the checker rejects (that shows only that this design fails there). Both programs use the same numerical
+library, so a bug inside it would affect both. Nothing here is peer reviewed; full limits below.
 
 **Why it matters.** One of chaos's founding examples now has a proof, which anyone can re-run, that chaotic motions
-exist in its equation (not that the famous picture is that set). The same checker, with the equation swapped, went on to prove our [laser result](https://github.com/Hashirama1337s/laser-chaos).
+exist in its equation (not that the famous picture is that set). The same checker, with the equation swapped, went on
+to prove our [laser result](https://github.com/Hashirama1337s/laser-chaos).
 
-**If you want to build on this.** Break a box and watch the proof fail: after `bash reproduce.sh`, run
+**Magic-trick line.** Five thin boxes of states, each stretched right across the next by one push of the forcing,
+are enough to prove that Ueda's spring hides infinitely many repeating motions.
+
+**Ceiling line.** One setting only. The theorem says nothing about most starting points, what a typical simulation
+settles into, or how fast nearby states separate, and it does not say the famous picture is this set.
+If you want to build on this: break a box and watch the proof fail. After `bash reproduce.sh`, run
 `./check_chain controls/neg_narrowC3.txt 64 40` from `proof/`; it ends `NOT VERIFIED`.
 
 ## At a glance
