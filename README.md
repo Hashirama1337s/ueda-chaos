@@ -16,7 +16,7 @@ Moki & Julio · 2026 · version 1.0.1
 
 **The analogy.** Think of kneading dough. Each push stretches the dough and lays it back across itself, so crumbs that start side by side end up far apart. We proved that one push stretches each of five thin boxes of states right across the next one. So every route on a simple map is followed by a real motion.
 
-**The surprise.** Small steps won. A first design tried to jump four pushes at once, and failed because the motion stretches about 2,500 times over them. Split into single pushes, every check passed.
+**The surprise.** Small steps worked. A first design tried to jump four pushes at once, and failed because the motion stretches about 2,500 times over them. Split into single pushes, every check passed.
 
 **What nobody knew.** As far as our dated search found, nobody had proved chaos for Ueda's spring, although other pushed systems had been proved chaotic.
 
@@ -43,7 +43,7 @@ stretches each of five thin boxes of states right across the next one on a route
 home box, stay home for one push or go round a five-push loop. So every route through the map is followed by a real
 motion. Where the picture breaks: a baker mixes all the dough; we prove the stretching only for five thin boxes.
 
-**The surprise.** Small steps won. A first design jumped from the start of the loop straight back to the saddle point
+**The surprise.** Small steps worked. A first design jumped from the start of the loop straight back to the saddle point
 the boxes were built around, in one go, and failed: over those four pushes the motion stretches by a factor of about
 2,500. Split into one-push links, every check passed. The box-chaining theorem is Zgliczyński and Gidea's (2004).
 
