@@ -12,6 +12,25 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
+**The question.** Yoshisuke Ueda studied a spring that gets stiffer as it stretches, with a little friction, pushed back and forth in a steady rhythm. Pictures of its motion became one of the founding examples of chaos. But pictures are not proof. Does the equation really contain chaos?
+
+**The analogy.** Think of kneading dough. Each push stretches the dough and lays it back across itself, so crumbs that start side by side end up far apart. We proved that one push stretches each of five thin boxes of states right across the next one. So every route on a simple map is followed by a real motion.
+
+**The surprise.** Small steps won. A first design tried to jump four pushes at once, and failed because the motion stretches about 2,500 times over them. Split into single pushes, every check passed.
+
+**What nobody knew.** As far as our dated search found, nobody had proved chaos for Ueda's spring, although other pushed systems had been proved chaotic.
+
+**Where we are.** Proved at one setting: infinitely many repeating motions exist. Two separately written programs check the whole chain, though they share one numerical library. Not yet reviewed by a human expert.
+
+**Why it matters.** One of chaos's founding examples now has a proof that anyone can re-run.
+
+**Magic-trick line.** Five thin boxes and one push are enough to show that a spring hides infinitely many repeating motions.
+
+**Ceiling line.** One setting only. We do not prove that the famous picture is this chaotic set, or what a typical run does.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** Yoshisuke Ueda, at Kyoto University, studied a spring that stiffens as it stretches, with a
 little friction, pushed back and forth once every 2π units of time: x'' + 0.05 x' + x^3 = 7.5 cos t. His own account
 calls this setting the "representative" Ueda chaotic attractor (the shape long simulations settle onto), one of the
@@ -49,6 +68,9 @@ are enough to prove that Ueda's spring hides infinitely many repeating motions.
 
 **Ceiling line.** One setting only. The theorem says nothing about most starting points, what a typical simulation
 settles into, or how fast nearby states separate, and it does not say the famous picture is this set.
+
+</details>
+
 If you want to build on this: break a box and watch the proof fail. After `bash reproduce.sh`, run
 `./check_chain controls/neg_narrowC3.txt 64 40` from `proof/`; it ends `NOT VERIFIED`.
 
