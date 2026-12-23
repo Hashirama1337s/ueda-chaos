@@ -2,6 +2,8 @@
 
 **Ueda's oscillator, a damped spring pushed back and forth and called chaotic for decades on the strength of simulations, is proved to have chaotic motions, with two independently written rigorous checkers.**
 
+![Ueda's oscillator: Called chaotic for decades because of simulations. Now there is a proof. Chaos, proved, at one setting, by two rigorous checkers.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23172757](brand/doi.svg)](https://doi.org/10.5281/zenodo.23172757) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1
